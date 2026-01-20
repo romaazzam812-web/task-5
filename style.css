@@ -1,0 +1,294 @@
+* {
+
+    box-sizing: border-box;
+}
+
+.body {
+
+    max-width: 1236px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 16px 8px;
+
+}
+
+.navbar {
+
+    background-color: #007BFF;
+    position: sticky;
+    top: 0;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 99;
+}
+
+.navlogo {
+
+    width: 7%;
+    padding-left: 10px;
+}
+
+.By-searching {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navsearch {
+
+    background-color: #ffffff;
+    border-radius: 3px;
+    padding: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 10px;
+
+
+}
+
+input {
+
+    border: none;
+    outline: none;
+    background: none;
+    font-family: Glory;
+    font-size: 16px;
+    font-weight: 400;
+    color: #131111;
+
+}
+
+
+.search {
+
+    background-color: #630feb;
+    border: 2px solid #630feb;
+    border-radius: 6px;
+    padding: 10px 12px;
+    margin-right: 20px;
+    color: #ffffff;
+}
+
+
+.Price1 {
+
+    
+    background-color: #ffffff;
+    border-radius: 3px;
+    padding: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 5px;
+
+}
+
+.Price2 {
+
+    background-color: #ffffff;
+    border-radius: 3px;
+    padding: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 5px;
+
+
+}
+
+.filter {
+
+    background-color: #630feb;
+    border: 2px solid #630feb;
+    border-radius: 6px;
+    padding: 10px 12px;
+    margin-right: 10px;
+    color: #ffffff;
+}
+
+h1 {
+    display: flex;
+    font-family: cairo;
+    font-size: 48px;
+    font-weight: 700;
+    padding: 16px 8px;
+    margin: 24px 40px;
+
+}
+
+h1 u {
+
+    width: 100px;
+    height: 6px;
+    border-radius: 60px;
+    text-decoration: underline #007BFF;
+
+
+}
+
+.Products {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    max-width: 1236px;
+    margin: 24px auto;
+    padding: 16px 8px;
+
+}
+
+.Product {
+
+    width: calc((100% - 36px) / 4);
+    border: 1px solid #323232;
+    border-radius: 6px;
+    padding: 16px 8px;
+
+
+
+}
+
+h3 {
+
+    font-family: Glory;
+    font-size: 22px;
+    font-weight: 700;
+    color: #323232 58.82%;
+}
+
+p {
+
+    font-family: Glory;
+    font-size: 20px;
+    font-weight: 700;
+    color: #323232;
+}
+
+
+
+img {
+    display: flex;
+    width: 100%;
+    aspect-ratio: 276/184;
+    top: 202px;
+    left: 738px;
+    right: 738px;
+    border: 1px solid #ffffff;
+    border-radius: 6px;
+    overflow: hidden;
+    object-fit: cover;
+}
+
+.price {
+
+    display: flex;
+    gap: 6px;
+}
+
+.New-price {
+
+    font-family: Glory;
+    font: size 22px;
+    font-weight: 700;
+    color: #28A745;
+}
+
+.Old-price {
+
+
+    font-family: Glory;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: line-through;
+    color: #DC3545;
+}
+
+.provide {
+    display: flex;
+    gap: 6px;
+}
+
+.cart-provide {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: calc((100% - 6px - 50px));
+    font-family: Glory;
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    background-color: #007BFF;
+    border: 2px solid;
+    gap: 6px;
+    border-bottom-left-radius: 6px;
+
+}
+
+
+.fav-provide {
+
+    width: 50px;
+    height: 50px;
+    border: 2px solid #007BFF;
+    color: #ffffff;
+    border-bottom-right-radius: 6px;
+
+
+}
+
+.fav-provide img {
+
+    width: 30px;
+    height: 30px;
+    border: #007BFF;
+
+
+
+}
+
+.cart-provide img {
+    width: 24px;
+    height: 24px;
+    border: #007BFF;
+}
+
+
+
+
+
+@media screen and (max-width: 900px) {
+
+    .Product {
+
+        width: calc((100% - 24px) / 3);
+
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+
+    .Product {
+
+        width: calc((100% - 12px) / 2);
+
+    }
+
+}
+
+@media screen and (max-width: 360px) {
+
+
+    .Product {
+
+        width: calc((100%));
+
+    }
+
+}
